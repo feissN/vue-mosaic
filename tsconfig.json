@@ -16,7 +16,7 @@
 
     /* Linting */
     "strict": true,
-    // "noUnusedLocals": true,
+    // "noUnusedLocals": false, // Enable this to report errors on unused local variables
     // "noUnusedParameters": true,
     // "noFallthroughCasesInSwitch": true
   },
